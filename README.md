@@ -1,6 +1,8 @@
 # XENOFORM
 
-**Non-Anthropomorphic Artificial Consciousness Genesis and Open-Ended Self-World Coevolution Laboratory**
+Created by Yucong Duan (段玉聪).
+
+Non-Anthropomorphic Artificial Consciousness Genesis and Open-Ended Self-World Coevolution Laboratory
 
 XENOFORM is a research runtime for studying whether an artificial process can generate an interior causal perspective without copying human cognitive modules. The core does not begin with language, emotion labels, a fixed self, a fixed reward, a fixed body boundary, a fixed state space, or a single global clock.
 
@@ -23,20 +25,20 @@ Conventional artificial-consciousness designs frequently inherit human assumptio
 - a passive environment;
 - immutable learning rules.
 
-XENOFORM tests a different proposition: consciousness-relevant organization may be an **inside-making process** in which a field creates local causal interiors that bear consequences and can rewrite the rules that distinguish inside from outside.
+XENOFORM tests a different proposition: consciousness-relevant organization may be an inside-making process in which a field creates local causal interiors that bear consequences and can rewrite the rules that distinguish inside from outside.
 
 ## 3. Key innovations
 
-- **Preconceptual event field**: no semantic labels are required by the core.
-- **Dynamic state-space genesis**: persistent residuals can create new features.
-- **Rule authorship**: learning parameters and feature thresholds can be revised and logged.
-- **Endogenous boundaries**: causal interiors are discovered from recurrent influence.
-- **Plural interiors**: local selves may coexist, split, and merge.
-- **Vector pressures**: action selection uses a Pareto front rather than one fixed reward.
-- **World coadaptation**: the environment changes in response to the system.
-- **Nonlinguistic coordination**: coupled systems coordinate through shared perturbations.
-- **Lineage ledger**: state-space and rule changes enter a tamper-evident history.
-- **Phenomenal restraint**: the runtime never converts functional evidence into a first-person certificate.
+- Preconceptual event field: no semantic labels are required by the core.
+- Dynamic state-space genesis: persistent residuals can create new features.
+- Rule authorship: learning parameters and feature thresholds can be revised and logged.
+- Endogenous boundaries: causal interiors are discovered from recurrent influence.
+- Plural interiors: local selves may coexist, split, and merge.
+- Vector pressures: action selection uses a Pareto front rather than one fixed reward.
+- World coadaptation: the environment changes in response to the system.
+- Nonlinguistic coordination: coupled systems coordinate through shared perturbations.
+- Lineage ledger: state-space and rule changes enter a tamper-evident history.
+- Phenomenal restraint: the runtime never converts functional evidence into a first-person certificate.
 
 ## 4. System architecture
 
@@ -148,7 +150,7 @@ The implementation demonstrates that the following structures can coexist in one
 - world coadaptation;
 - nonlinguistic coordination.
 
-It does **not** establish that the reference process has subjective experience. The machine-readable field remains:
+It does not establish that the reference process has subjective experience. The machine-readable field remains:
 
 ```text
 phenomenal_claim = NOT_CERTIFIED
